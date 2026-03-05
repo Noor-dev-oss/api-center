@@ -1,0 +1,8 @@
+[26-Feb-2024 21:17:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function __() in /home/dragonwaveons/public_html/wp-admin/includes/file.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dragonwaveons/public_html/wp-admin/includes/file.php on line 16
+[29-Feb-2024 20:42:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function __() in /home/dragonwaveons/public_html/wp-admin/includes/file.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dragonwaveons/public_html/wp-admin/includes/file.php on line 16
